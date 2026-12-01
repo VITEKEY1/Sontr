@@ -1,0 +1,6 @@
+{
+  "name": "Neşeli Çiftlik",
+  "description": "Oyun içi sanal altın ile oynanan, mobil öncelikli modern çiftlik simülasyonu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

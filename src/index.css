@@ -1,0 +1,1125 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* =========================================================
+   CASUAL FARM GAME DESIGN SYSTEM (Wood, Parchment, Tactile)
+   ========================================================= */
+
+.game-panel {
+  background: linear-gradient(180deg, #FFFDF7 0%, #FAF4E6 100%);
+  border: 2px solid #D7C6A3;
+  box-shadow:
+    0 5px 0 0 #CBB58B,
+    0 8px 18px rgba(48, 32, 14, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.game-panel-soft {
+  background: linear-gradient(180deg, #FDFBF5 0%, #F5EEDF 100%);
+  border: 1.5px solid #DECFA9;
+  box-shadow:
+    0 3px 0 0 #D2BF97,
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.game-wood-bar {
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 232, 194, 0.04) 0px,
+      rgba(255, 232, 194, 0.04) 3px,
+      transparent 3px,
+      transparent 28px
+    ),
+    linear-gradient(180deg, #FDF8EB 0%, #F4E8D0 100%);
+  border-color: #CFB78B;
+  box-shadow:
+    0 3px 12px rgba(56, 36, 16, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.game-bottom-bar {
+  background: linear-gradient(180deg, #FDF9EE 0%, #EFE1C4 100%);
+  border-color: #C7AE80;
+  box-shadow:
+    0 -4px 16px rgba(56, 36, 16, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.game-wood-header {
+  background:
+    repeating-linear-gradient(
+      180deg,
+      rgba(255, 224, 178, 0.04) 0px,
+      rgba(255, 224, 178, 0.04) 2px,
+      transparent 2px,
+      transparent 12px
+    ),
+    linear-gradient(180deg, #8B572A 0%, #72431D 60%, #5B3314 100%);
+  border-color: #B98850;
+  box-shadow:
+    0 3px 0 0 #3D210B,
+    inset 0 1px 0 rgba(255, 238, 204, 0.28);
+}
+
+.game-wood-frame {
+  background: linear-gradient(180deg, #8B5A2B 0%, #6D421C 100%);
+  border: 2px solid #B5834B;
+  box-shadow:
+    0 6px 0 0 #44260D,
+    0 12px 24px rgba(42, 24, 10, 0.2),
+    inset 0 1px 0 rgba(255, 236, 200, 0.3);
+}
+
+.game-tab-tray {
+  background: linear-gradient(180deg, #E2D5B7 0%, #EAE0C7 100%);
+  border: 1.5px solid #C8B58D;
+  box-shadow: inset 0 2px 4px rgba(72, 48, 20, 0.12);
+}
+
+.game-coin-badge {
+  background: linear-gradient(180deg, #FFF7CE 0%, #FDE07B 55%, #F2C344 100%);
+  border: 1.5px solid #B97E12;
+  box-shadow:
+    0 2.5px 0 0 #8E5B08,
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.game-pasture-stage {
+  background:
+    radial-gradient(ellipse at 50% 78%, rgba(114, 176, 86, 0.28) 0%, rgba(114, 176, 86, 0) 68%),
+    linear-gradient(180deg, #EEF6E5 0%, #DFEDD1 62%, #CFE2BD 100%);
+}
+
+.game-btn-green {
+  background: linear-gradient(180deg, #2D9A5E 0%, #1F7A4C 100%);
+  border: 1px solid #165B38;
+  box-shadow:
+    0 3.5px 0 0 #124A2D,
+    inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+.game-btn-green:hover:not(:disabled) {
+  background: linear-gradient(180deg, #32A867 0%, #228452 100%);
+}
+.game-btn-green:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1.5px 0 0 #124A2D;
+}
+
+.game-btn-gold {
+  background: linear-gradient(180deg, #F59E0B 0%, #D97706 100%);
+  border: 1px solid #A85404;
+  box-shadow:
+    0 3.5px 0 0 #8A4303,
+    inset 0 1px 0 rgba(255, 246, 210, 0.45);
+}
+.game-btn-gold:hover:not(:disabled) {
+  background: linear-gradient(180deg, #FBBF24 0%, #E08209 100%);
+}
+.game-btn-gold:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1.5px 0 0 #8A4303;
+}
+
+/* =========================================================
+   AMBIENT & MULTI-PART ANIMAL SKELETAL RIG ANIMATIONS
+   ========================================================= */
+
+@keyframes farm-cloud-drift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(14px, -2px, 0);
+  }
+}
+
+@keyframes farm-gentle-float {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -3px, 0);
+  }
+}
+
+@keyframes farm-toast-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes farm-bird-flap {
+  0%, 100% {
+    transform: scaleY(1);
+  }
+  50% {
+    transform: scaleY(0.32);
+  }
+}
+
+@keyframes farm-butterfly-flap {
+  0%, 100% {
+    transform: scaleX(1) scaleY(1);
+  }
+  50% {
+    transform: scaleX(0.35) scaleY(1.06);
+  }
+}
+
+@keyframes farm-star-twinkle {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(0.95);
+  }
+  50% {
+    opacity: 0.92;
+    transform: scale(1.1);
+  }
+}
+
+@keyframes farm-warm-glow {
+  0%, 100% {
+    opacity: 0.86;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes farm-windmill-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes farm-animal-idle {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(0, -1.5px, 0) scale(1.02);
+  }
+}
+
+@keyframes farm-animal-hop {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  30% {
+    transform: translate3d(0, -7px, 0) scale(1.08, 0.96);
+  }
+  65% {
+    transform: translate3d(0, 1px, 0) scale(0.97, 1.03);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes farm-pop-heart {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0) scale(0.65);
+  }
+  25% {
+    opacity: 1;
+    transform: translate3d(0, -2px, 0) scale(1.1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(0, -18px, 0) scale(0.92);
+  }
+}
+
+@keyframes farm-ready-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.95;
+  }
+  50% {
+    transform: scale(1.25);
+    opacity: 0.65;
+  }
+}
+
+@keyframes farm-bee-orbit {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  25% {
+    transform: translate3d(6px, -4px, 0);
+  }
+  50% {
+    transform: translate3d(10px, 1px, 0);
+  }
+  75% {
+    transform: translate3d(4px, 4px, 0);
+  }
+}
+
+@keyframes farm-chimney-smoke {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 4px, 0) scale(0.65);
+  }
+  25% {
+    opacity: 0.65;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(5px, -16px, 0) scale(1.35);
+  }
+}
+
+@keyframes farm-flower-sway {
+  0%, 100% {
+    transform: rotate(-3.5deg);
+  }
+  50% {
+    transform: rotate(3.5deg);
+  }
+}
+
+@keyframes farm-water-flow {
+  0% {
+    opacity: 0.45;
+    transform: translate3d(0, -1px, 0);
+  }
+  50% {
+    opacity: 0.95;
+    transform: translate3d(0, 1.5px, 0);
+  }
+  100% {
+    opacity: 0.45;
+    transform: translate3d(0, -1px, 0);
+  }
+}
+
+@keyframes farm-shooting-star {
+  0%, 76% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) rotate(22deg) scaleX(0.4);
+  }
+  80% {
+    opacity: 0.95;
+    transform: translate3d(28px, 12px, 0) rotate(22deg) scaleX(1);
+  }
+  88%, 100% {
+    opacity: 0;
+    transform: translate3d(110px, 44px, 0) rotate(22deg) scaleX(0.25);
+  }
+}
+
+@keyframes farm-float-up {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0) scale(0.92);
+  }
+  18% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  80% {
+    opacity: 1;
+    transform: translate3d(0, -16px, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(0, -24px, 0) scale(0.96);
+  }
+}
+
+/* Multi-Part Animal Rig Animations */
+@keyframes rig-breathe {
+  0%, 100% {
+    transform: scaleY(1) scaleX(1);
+  }
+  50% {
+    transform: scaleY(1.032) scaleX(0.988);
+  }
+}
+
+@keyframes rig-head-bob {
+  0%, 60%, 100% {
+    transform: rotate(0deg) translate3d(0, 0, 0);
+  }
+  20% {
+    transform: rotate(-4deg) translate3d(-0.5px, 1px, 0);
+  }
+  38% {
+    transform: rotate(3.5deg) translate3d(0.5px, -0.5px, 0);
+  }
+}
+
+@keyframes rig-peck {
+  0%, 72%, 100% {
+    transform: rotate(0deg) translate3d(0, 0, 0);
+  }
+  78% {
+    transform: rotate(12deg) translate3d(2px, 3px, 0);
+  }
+  84% {
+    transform: rotate(-3deg) translate3d(0, 0, 0);
+  }
+  90% {
+    transform: rotate(10deg) translate3d(2px, 2.5px, 0);
+  }
+}
+
+@keyframes rig-blink {
+  0%, 44%, 48%, 92%, 96%, 100% {
+    transform: scaleY(1);
+  }
+  46%, 94% {
+    transform: scaleY(0.12);
+  }
+}
+
+@keyframes rig-wing-flutter {
+  0%, 65%, 100% {
+    transform: rotate(0deg);
+  }
+  75% {
+    transform: rotate(-10deg) translate3d(0, -1px, 0);
+  }
+  85% {
+    transform: rotate(3deg);
+  }
+}
+
+@keyframes rig-bee-hover {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-1.5deg);
+  }
+  50% {
+    transform: translate3d(0, -4.5px, 0) rotate(2deg);
+  }
+}
+
+@keyframes rig-bee-wing {
+  0%, 100% {
+    transform: scaleY(1) rotate(0deg);
+  }
+  50% {
+    transform: scaleY(0.45) rotate(-14deg);
+  }
+}
+
+@keyframes rig-tail-wag {
+  0%, 100% {
+    transform: rotate(-5deg);
+  }
+  50% {
+    transform: rotate(8deg);
+  }
+}
+
+@keyframes rig-ear-twitch {
+  0%, 78%, 100% {
+    transform: rotate(0deg);
+  }
+  84% {
+    transform: rotate(-9deg);
+  }
+  90% {
+    transform: rotate(4deg);
+  }
+}
+
+@keyframes rig-yard-patrol {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  35% {
+    transform: translate3d(4px, -1px, 0);
+  }
+  70% {
+    transform: translate3d(-4px, 0, 0);
+  }
+}
+
+.rig-breathe {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  animation: rig-breathe 3.6s ease-in-out infinite;
+}
+
+.rig-head-bob {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  animation: rig-head-bob 5.2s ease-in-out infinite;
+}
+
+.rig-peck {
+  transform-box: fill-box;
+  transform-origin: left bottom;
+  animation: rig-peck 5.8s ease-in-out infinite;
+}
+
+.rig-blink {
+  transform-box: fill-box;
+  transform-origin: center center;
+  animation: rig-blink 4.8s ease-in-out infinite;
+}
+
+.rig-wing-flutter {
+  transform-box: fill-box;
+  transform-origin: left top;
+  animation: rig-wing-flutter 4.4s ease-in-out infinite;
+}
+
+.rig-bee-hover {
+  transform-box: fill-box;
+  transform-origin: center center;
+  animation: rig-bee-hover 2.4s ease-in-out infinite;
+}
+
+.rig-bee-wing {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  animation: rig-bee-wing 0.16s linear infinite;
+}
+
+.rig-tail-wag {
+  transform-box: fill-box;
+  transform-origin: top center;
+  animation: rig-tail-wag 3.2s ease-in-out infinite;
+}
+
+.rig-ear-twitch {
+  transform-box: fill-box;
+  transform-origin: bottom center;
+  animation: rig-ear-twitch 4.6s ease-in-out infinite;
+}
+
+.animate-farm-cloud {
+  animation: farm-cloud-drift 14s ease-in-out infinite;
+}
+
+.animate-farm-float {
+  animation: farm-gentle-float 4.5s ease-in-out infinite;
+}
+
+.animate-farm-toast {
+  animation: farm-toast-in 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate-farm-bird-flap {
+  transform-origin: center;
+  animation: farm-bird-flap 0.85s ease-in-out infinite;
+}
+
+.animate-farm-butterfly-flap {
+  transform-origin: center;
+  animation: farm-butterfly-flap 0.42s ease-in-out infinite;
+}
+
+.animate-farm-star {
+  animation: farm-star-twinkle 4.8s ease-in-out infinite;
+}
+
+.animate-farm-warm-glow {
+  animation: farm-warm-glow 3.8s ease-in-out infinite;
+}
+
+.animate-farm-windmill-spin {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: farm-windmill-spin 14s linear infinite;
+}
+
+.animate-farm-animal-idle {
+  animation: farm-animal-idle 4.2s ease-in-out infinite;
+}
+
+.animate-farm-animal-hop {
+  animation: farm-animal-hop 0.48s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.animate-farm-pop-heart {
+  animation: farm-pop-heart 0.72s ease-out forwards;
+}
+
+.animate-farm-ready-pulse {
+  animation: farm-ready-pulse 2s ease-in-out infinite;
+}
+
+.animate-farm-bee-orbit {
+  animation: farm-bee-orbit 4.6s ease-in-out infinite;
+}
+
+.animate-farm-chimney-smoke {
+  animation: farm-chimney-smoke 3.4s ease-out infinite;
+}
+
+.animate-farm-flower-sway {
+  transform-box: fill-box;
+  transform-origin: bottom center;
+  animation: farm-flower-sway 3.6s ease-in-out infinite;
+}
+
+.animate-farm-water-flow {
+  animation: farm-water-flow 1.8s ease-in-out infinite;
+}
+
+.animate-farm-shooting-star {
+  animation: farm-shooting-star 16s ease-out infinite;
+}
+
+.animate-farm-float-up {
+  animation: farm-float-up 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-farm-yard-patrol {
+  animation: rig-yard-patrol 7.5s ease-in-out infinite;
+}
+
+@keyframes deli-card-craft {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  30% {
+    transform: translate3d(0, 2px, 0) scale(0.988);
+  }
+  65% {
+    transform: translate3d(0, -2px, 0) scale(1.012);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes deli-emblem-pop {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1) rotate(0deg);
+  }
+  35% {
+    transform: translate3d(0, -5px, 0) scale(1.1) rotate(-4deg);
+  }
+  70% {
+    transform: translate3d(0, 1px, 0) scale(0.97) rotate(2deg);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(1) rotate(0deg);
+  }
+}
+
+@keyframes deli-shelf-arrive {
+  0% {
+    transform: translate3d(0, -4px, 0) scale(0.94);
+  }
+  50% {
+    transform: translate3d(0, 1px, 0) scale(1.05);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes deli-stock-rise {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0) scale(0.88);
+  }
+  20% {
+    opacity: 1;
+    transform: translate3d(0, -1px, 0) scale(1.04);
+  }
+  80% {
+    opacity: 1;
+    transform: translate3d(0, -9px, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(0, -13px, 0) scale(0.95);
+  }
+}
+
+.animate-deli-card-craft {
+  animation: deli-card-craft 360ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.animate-deli-emblem-pop {
+  animation: deli-emblem-pop 380ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.animate-deli-shelf-arrive {
+  animation: deli-shelf-arrive 400ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.animate-deli-stock-rise {
+  animation: deli-stock-rise 1050ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Deli Wooden Vitrine Surfaces */
+.deli-wood-cabinet {
+  background:
+    repeating-linear-gradient(
+      180deg,
+      rgba(255, 224, 178, 0.03) 0px,
+      rgba(255, 224, 178, 0.03) 2px,
+      transparent 2px,
+      transparent 16px
+    ),
+    linear-gradient(180deg, #744724 0%, #5B3519 60%, #482811 100%);
+  border-color: #C7A06C;
+  box-shadow: 0 5px 0 0 #381F0D, inset 0 1px 0 rgba(255, 238, 210, 0.22);
+}
+
+.deli-wood-plank {
+  background: linear-gradient(180deg, #A97140 0%, #865429 55%, #693D1B 100%);
+  box-shadow: 0 3px 0 0 #351C0B, inset 0 1px 0 rgba(255, 237, 204, 0.32);
+}
+
+.deli-shelf-tray {
+  background-color: #FFF9EC;
+  border-color: #E3CBA1;
+  box-shadow: 0 2px 0 0 rgba(62, 34, 14, 0.28);
+}
+
+.deli-shelf-tray-quality {
+  background: linear-gradient(180deg, #FFFDF4 0%, #FEF2CA 100%);
+  border-color: #DFAF3E;
+  box-shadow: 0 2px 0 0 rgba(122, 77, 0, 0.28), 0 0 12px rgba(250, 204, 21, 0.16);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* =========================================================
+   UNIFIED NIGHT MODE OVERRIDES (html.theme-night)
+   Preserves day palette 100% when .theme-night is absent.
+   ========================================================= */
+.theme-night {
+  color-scheme: dark;
+}
+
+.theme-night .game-panel {
+  background: linear-gradient(180deg, #182242 0%, #131B36 100%);
+  border-color: #313F70;
+  box-shadow:
+    0 5px 0 0 #090F22,
+    0 8px 18px rgba(4, 7, 18, 0.45),
+    inset 0 1px 0 rgba(199, 210, 254, 0.08);
+}
+
+.theme-night .game-panel-soft {
+  background: linear-gradient(180deg, #1A2444 0%, #151E3B 100%);
+  border-color: #2E3B68;
+  box-shadow:
+    0 3px 0 0 #090F22,
+    inset 0 1px 0 rgba(199, 210, 254, 0.07);
+}
+
+.theme-night .game-wood-bar {
+  background: linear-gradient(180deg, rgba(16, 23, 48, 0.97) 0%, rgba(12, 18, 39, 0.98) 100%);
+  border-color: #2F3E6E;
+  box-shadow:
+    0 3px 14px rgba(3, 6, 16, 0.55),
+    inset 0 1px 0 rgba(199, 210, 254, 0.08);
+}
+
+.theme-night .game-bottom-bar {
+  background: linear-gradient(180deg, rgba(17, 25, 52, 0.97) 0%, rgba(11, 16, 36, 0.99) 100%);
+  border-color: #2F3E6E;
+  box-shadow:
+    0 -4px 18px rgba(3, 6, 16, 0.65),
+    inset 0 1px 0 rgba(199, 210, 254, 0.08);
+}
+
+.theme-night .game-wood-header {
+  background: linear-gradient(180deg, #2D243C 0%, #221B31 60%, #191426 100%);
+  border-color: #4D4270;
+  box-shadow:
+    0 3px 0 0 #090F22,
+    inset 0 1px 0 rgba(253, 224, 150, 0.12);
+}
+
+.theme-night .game-wood-frame {
+  background: linear-gradient(180deg, #29223B 0%, #1C182B 100%);
+  border-color: #4A406B;
+  box-shadow:
+    0 6px 0 0 #080D1D,
+    0 12px 24px rgba(2, 5, 16, 0.55),
+    inset 0 1px 0 rgba(253, 224, 150, 0.12);
+}
+
+.theme-night .game-tab-tray {
+  background: linear-gradient(180deg, #1B2547 0%, #1E294E 100%);
+  border-color: #2F3E6E;
+  box-shadow: inset 0 2px 4px rgba(5, 8, 20, 0.45);
+}
+
+.theme-night .game-pasture-stage {
+  background:
+    radial-gradient(ellipse at 50% 78%, rgba(52, 211, 153, 0.12) 0%, rgba(52, 211, 153, 0) 68%),
+    linear-gradient(180deg, #17273C 0%, #152534 62%, #13222C 100%);
+}
+
+/* Header & Bottom Nav glass */
+.theme-night .bg-\[\#FCFBF6\]\/92 {
+  background-color: rgba(15, 22, 46, 0.94);
+}
+.theme-night .bg-\[\#FCFBF6\]\/95 {
+  background-color: rgba(15, 22, 46, 0.96);
+}
+
+/* Primary Card & Panel Surfaces -> Deep Navy & Midnight Blue */
+.theme-night .bg-\[\#FFFDF8\],
+.theme-night .bg-\[\#FAFDF9\],
+.theme-night .bg-\[\#FFFDFB\],
+.theme-night .bg-\[\#FFFBF9\],
+.theme-night .bg-\[\#FFFEF7\],
+.theme-night .bg-\[\#FFFDF7\],
+.theme-night .bg-white {
+  background-color: #151E3B;
+}
+
+.theme-night .bg-white\/60,
+.theme-night .bg-white\/70,
+.theme-night .bg-white\/75,
+.theme-night .bg-white\/80 {
+  background-color: rgba(21, 30, 59, 0.84);
+}
+
+.theme-night .bg-black\/10 {
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+/* Secondary / Muted Card & Locked Surfaces -> Midnight Indigo */
+.theme-night .bg-\[\#F8F9F4\],
+.theme-night .bg-\[\#FAFBF7\],
+.theme-night .bg-\[\#FAF4E6\],
+.theme-night .bg-\[\#F5F7EE\],
+.theme-night .bg-\[\#F5F8F0\],
+.theme-night .bg-\[\#F6F8F1\],
+.theme-night .bg-\[\#F6F8F3\],
+.theme-night .bg-\[\#F8FCF9\],
+.theme-night .bg-\[\#F2F5EC\],
+.theme-night .bg-\[\#F1F5EE\],
+.theme-night .bg-\[\#F0F2EC\] {
+  background-color: #1A2444;
+}
+
+/* Accent & Tinted Strips -> Soft Purple / Midnight Blue */
+.theme-night .bg-\[\#E5ECD9\],
+.theme-night .bg-\[\#EFF2EA\],
+.theme-night .bg-\[\#EFF4EA\],
+.theme-night .bg-\[\#EFF5EB\],
+.theme-night .bg-\[\#EAEFE3\],
+.theme-night .bg-\[\#EAEFE4\],
+.theme-night .bg-\[\#EAF1E4\],
+.theme-night .bg-\[\#E2EDE0\],
+.theme-night .bg-\[\#E2E9DC\],
+.theme-night .bg-\[\#E3ECE2\],
+.theme-night .bg-\[\#E6EDE0\],
+.theme-night .bg-\[\#DFE5D6\],
+.theme-night .bg-\[\#CBD5C5\] {
+  background-color: #202C52;
+}
+
+.theme-night .bg-\[\#EEF6EF\],
+.theme-night .bg-\[\#EEF8F1\],
+.theme-night .bg-\[\#EFF7F2\],
+.theme-night .bg-\[\#F0FAF3\],
+.theme-night .bg-\[\#F3FBF5\],
+.theme-night .bg-\[\#E1F2E7\],
+.theme-night .bg-\[\#E2F3E9\],
+.theme-night .bg-\[\#D7EEDF\] {
+  background-color: #17333A;
+}
+
+.theme-night .bg-\[\#FFF7E8\],
+.theme-night .bg-\[\#FEF9E3\],
+.theme-night .bg-\[\#FDF6E8\],
+.theme-night .bg-\[\#FDEFD9\],
+.theme-night .bg-\[\#FEF3C7\],
+.theme-night .bg-\[\#EFE7D6\] {
+  background-color: #2B2542;
+}
+
+.theme-night .bg-\[\#FDF0EA\],
+.theme-night .bg-\[\#FDF2F7\],
+.theme-night .bg-\[\#FFF9F6\],
+.theme-night .bg-\[\#FEECE8\] {
+  background-color: #2E1F38;
+}
+
+.theme-night .bg-\[\#D7E0CB\]\/70 {
+  background-color: rgba(51, 65, 115, 0.55);
+}
+
+.theme-night .bg-\[\#FEF3C7\]\/70 {
+  background-color: rgba(65, 53, 99, 0.7);
+}
+
+.theme-night .bg-\[\#FEE4E2\]\/70 {
+  background-color: rgba(127, 29, 29, 0.4);
+}
+
+/* Gradient Card Overrides */
+.theme-night .from-\[\#FFFDF7\].to-\[\#FEF7DF\],
+.theme-night .from-\[\#FFFDF7\].to-\[\#FEF5D6\] {
+  --tw-gradient-from: #1D2549;
+  --tw-gradient-to: #2A2552;
+}
+.theme-night .from-\[\#EEF8F1\].to-\[\#FFFDF8\] {
+  --tw-gradient-from: #16333A;
+  --tw-gradient-to: #151E3B;
+}
+
+/* Hover Backgrounds */
+.theme-night .hover\:bg-\[\#EFF5EB\]:hover,
+.theme-night .hover\:bg-\[\#EFF7F2\]:hover,
+.theme-night .hover\:bg-\[\#F6F8F3\]:hover,
+.theme-night .hover\:bg-\[\#F1F5EE\]:hover,
+.theme-night .hover\:bg-\[\#EAEFE4\]:hover,
+.theme-night .hover\:bg-\[\#EFF4EA\]:hover,
+.theme-night .hover\:bg-\[\#E2EDE0\]:hover,
+.theme-night .hover\:bg-\[\#D2EBD9\]:hover {
+  background-color: #263561;
+}
+
+.theme-night .hover\:bg-\[\#FDF6E8\]:hover,
+.theme-night .hover\:bg-\[\#FDE68A\]:hover,
+.theme-night .hover\:bg-\[\#FEF3C7\]\/70:hover,
+.theme-night .hover\:bg-\[\#FDE9A8\]\/60:hover {
+  background-color: #383059;
+}
+
+/* Dark charcoal buttons on light cards */
+.theme-night .bg-\[\#273829\],
+.theme-night .bg-\[\#1B2A1E\] {
+  background-color: #26483A;
+}
+.theme-night .hover\:bg-\[\#1B2A1E\]:hover,
+.theme-night .hover\:bg-\[\#2B402E\]:hover {
+  background-color: #1F7A4C;
+}
+
+/* Borders & Dividers */
+.theme-night .border-\[\#D7E0CB\],
+.theme-night .border-\[\#D8DFCF\],
+.theme-night .border-\[\#D8E2CE\],
+.theme-night .border-\[\#D2DEC5\],
+.theme-night .border-\[\#D2DAC8\],
+.theme-night .border-\[\#D4DEC8\],
+.theme-night .border-\[\#DCE2D4\],
+.theme-night .border-\[\#DCE4D5\],
+.theme-night .border-\[\#C8D7BD\],
+.theme-night .border-\[\#C8D8BF\],
+.theme-night .border-\[\#C9DEC9\],
+.theme-night .border-\[\#CBDCC9\],
+.theme-night .border-\[\#CFE0C5\],
+.theme-night .border-\[\#E0E6D8\],
+.theme-night .border-\[\#E2E8DA\],
+.theme-night .border-\[\#E4EBDA\],
+.theme-night .border-\[\#E8EEE1\],
+.theme-night .border-\[\#EDF2E8\],
+.theme-night .border-\[\#D7C6A3\],
+.theme-night .border-\[\#DECFA9\],
+.theme-night .border-\[\#C8B58D\] {
+  border-color: #2E3B68;
+}
+
+.theme-night .border-\[\#1F7A4C\],
+.theme-night .border-\[\#9FD3B1\],
+.theme-night .border-\[\#9AD3AF\],
+.theme-night .border-\[\#8AC9A1\],
+.theme-night .border-\[\#7CC799\],
+.theme-night .border-\[\#B8DFC6\],
+.theme-night .border-\[\#C4DEC8\],
+.theme-night .border-\[\#C4E5CE\],
+.theme-night .border-\[\#C8DEC9\],
+.theme-night .border-\[\#CBE6D4\],
+.theme-night .border-\[\#E1EFE5\] {
+  border-color: #2C5E5A;
+}
+
+.theme-night .border-\[\#E5D3A7\],
+.theme-night .border-\[\#DFAF3E\],
+.theme-night .border-\[\#E5D4B5\],
+.theme-night .border-\[\#E5D5B5\],
+.theme-night .border-\[\#E6D4B5\],
+.theme-night .border-\[\#E7D4B5\],
+.theme-night .border-\[\#E4D3B1\],
+.theme-night .border-\[\#EADBA3\],
+.theme-night .border-\[\#EEE6D5\],
+.theme-night .border-\[\#EED083\],
+.theme-night .border-\[\#EED09D\],
+.theme-night .border-\[\#F2D58B\],
+.theme-night .border-\[\#D7C098\] {
+  border-color: #4D4270;
+}
+
+.theme-night .border-\[\#E6C8BC\],
+.theme-night .border-\[\#E8CAD8\],
+.theme-night .border-\[\#E8C5BA\],
+.theme-night .border-\[\#E8A09A\] {
+  border-color: #5C3B5B;
+}
+
+.theme-night .divide-\[\#E8EEE3\] > :not(:last-child),
+.theme-night .divide-\[\#EDF2E8\] > :not(:last-child) {
+  border-color: #263259;
+}
+
+/* Primary & Secondary Typography */
+.theme-night .text-\[\#1B2A1E\],
+.theme-night .text-\[\#2F5233\],
+.theme-night .text-\[\#3A4A3D\] {
+  color: #EEF2FF;
+}
+
+.theme-night .text-\[\#3C5C43\],
+.theme-night .text-\[\#3F5342\],
+.theme-night .text-\[\#435345\],
+.theme-night .text-\[\#4C6250\],
+.theme-night .text-\[\#4C6651\],
+.theme-night .text-\[\#4F6151\],
+.theme-night .text-\[\#526354\] {
+  color: #C7D2FE;
+}
+
+.theme-night .text-\[\#5A6B5C\],
+.theme-night .text-\[\#5D6D5F\],
+.theme-night .text-\[\#627264\],
+.theme-night .text-\[\#667668\],
+.theme-night .text-\[\#6B7B6D\],
+.theme-night .text-\[\#6E7F70\],
+.theme-night .text-\[\#7A8A7B\],
+.theme-night .text-\[\#6B6352\],
+.theme-night .text-\[\#6B5A42\],
+.theme-night .text-\[\#6F532A\],
+.theme-night .text-\[\#6F5829\],
+.theme-night .text-\[\#9A8B68\] {
+  color: #9FB0D8;
+}
+
+.theme-night .hover\:text-\[\#1B2A1E\]:hover {
+  color: #FFFFFF;
+}
+
+/* Accent Emerald & Warm Gold Readability on Dark Navy */
+.theme-night .text-\[\#1F7A4C\] {
+  color: #5EEAD4;
+}
+
+.theme-night .text-\[\#B45309\],
+.theme-night .text-\[\#7A4D00\],
+.theme-night .text-\[\#8A5600\],
+.theme-night .text-\[\#92400E\] {
+  color: #FCD34D;
+}
+
+/* Preserve dark bronze text on bright warm-gold badges */
+.theme-night .from-\[\#FFF7DA\] .text-\[\#8A5600\],
+.theme-night .from-\[\#FFF6D6\].text-\[\#8A5600\],
+.theme-night .game-coin-badge .text-\[\#6F4300\] {
+  color: #6F4300;
+}
+
+.theme-night .text-\[\#B42318\] {
+  color: #FCA5A5;
+}
+
+/* Tactile Card Shadows */
+.theme-night .shadow-\[0_6px_0_0_\#DECBB0\],
+.theme-night .shadow-\[0_4px_0_0_\#E3D7BF\],
+.theme-night .shadow-\[0_6px_0_0_\#D5DFCA\],
+.theme-night .shadow-\[0_5px_0_0_\#DCE4D2\],
+.theme-night .shadow-\[0_4px_0_0_\#DCE4D2\],
+.theme-night .shadow-\[0_4px_0_0_\#CCE4D4\],
+.theme-night .shadow-\[0_3px_0_0_\#DCE4D2\],
+.theme-night .shadow-\[0_3px_0_0_\#E1E6D9\],
+.theme-night .shadow-\[0_3px_0_0_\#E6D9B8\],
+.theme-night .shadow-\[0_3px_0_0_\#D2E2D2\],
+.theme-night .shadow-\[0_3px_0_0_\#E5D7BF\],
+.theme-night .shadow-\[0_3px_0_0_\#D5E1D4\],
+.theme-night .shadow-\[0_2px_0_0_\#DDE5D2\],
+.theme-night .shadow-\[0_2px_0_0_\#E3EAD9\],
+.theme-night .shadow-\[0_2px_0_0_\#EAE0CA\],
+.theme-night .shadow-\[0_2px_0_0_\#E5ECD9\] {
+  box-shadow: 0 4px 0 0 #090F22;
+}
+
+.theme-night .deli-wood-cabinet {
+  background:
+    repeating-linear-gradient(
+      180deg,
+      rgba(255, 224, 178, 0.025) 0px,
+      rgba(255, 224, 178, 0.025) 2px,
+      transparent 2px,
+      transparent 16px
+    ),
+    linear-gradient(180deg, #2D2026 0%, #201720 65%, #17121C 100%);
+  border-color: #5C496B;
+  box-shadow: 0 5px 0 0 #090F22, inset 0 1px 0 rgba(253, 224, 150, 0.12);
+}
+
+.theme-night .deli-wood-plank {
+  background: linear-gradient(180deg, #4C362E 0%, #382724 55%, #271B1A 100%);
+  box-shadow: 0 3px 0 0 #090F22, inset 0 1px 0 rgba(253, 224, 150, 0.14);
+}
+
+.theme-night .deli-shelf-tray {
+  background-color: #1B2442;
+  border-color: #364575;
+  box-shadow: 0 2px 0 0 #090F22;
+}
+
+.theme-night .deli-shelf-tray-quality {
+  background: linear-gradient(180deg, #26254A 0%, #32294A 100%);
+  border-color: #B48A30;
+  box-shadow: 0 2px 0 0 #090F22, 0 0 12px rgba(251, 191, 36, 0.14);
+}
